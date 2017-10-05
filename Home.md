@@ -43,7 +43,3 @@ Registrirani korisnik
 Neregistrirani korisnik
 
  Vidi popis lokacija i odabirom lokacije vidi popis sa prve tri projekcije koje počinju nakon trenutnog vremena za odabranu lokaciju.
-
-
-
-![ERA dijagram](https://i.imgur.com/hYvpmyK.png)
